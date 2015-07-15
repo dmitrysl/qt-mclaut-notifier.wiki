@@ -4,7 +4,7 @@ In order to build project with static linking you need to build Qt from sources 
 
 1. You need installed mingw gcc 4.9, 7zip
 
-2. Download the latest Qt:
+2. Download the latest Qt, for example:
 
 http://download.qt-project.org/official_releases/qt/5.5/5.5.0/single/qt-everywhere-opensource-src-5.5.0.7z
 
